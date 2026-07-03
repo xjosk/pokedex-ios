@@ -30,6 +30,8 @@ class PokemonDetailViewModel {
                 if case .noInternet = error {
                     pokemonDetailState = .failure(String("No hay conexión a internet."))
                 }
+                
+                pokemonDetailState = .failure(String(describing: error))
             }
             catch {
                 pokemonDetailState = .failure(String(describing: error))

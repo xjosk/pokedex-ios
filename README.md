@@ -35,18 +35,18 @@ Nota: No consideré necesario utilizar Combine para este proyecto ya que el esta
 
 
 ##### Diagrama de arquitectura del manejo del repositorio de PokedexRepository dentro del ViewModel "PokedexCatalogViewModel".
-![image](./assets/pokedex-diagram.png)
+![image](./Assets/pokedex-diagram.png)
 
 ##### Vista de la arquitectura principal
-![image](./assets/main-page.png)
+![image](./Assets/main-page.png)
 
 #### Features adicionales
 
 Al hacer click en un Pokémon, podemos ver sus detalles.
-![image](./assets/detail-page.png)
+![image](./Assets/detail-page.png)
 
-[▶️ Ver vídeo de cómo funciona con conexión](./assets/app.mov)
-[▶️ Ver vídeo de cómo funciona sin conexión](./assets/app.mov)
+[▶️ Ver vídeo de cómo funciona con conexión](./Assets/app.mov)
+[▶️ Ver vídeo de cómo funciona sin conexión](./Assets/app.mov)
 
 #### Mejoras y pendientes
 
