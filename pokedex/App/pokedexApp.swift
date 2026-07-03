@@ -12,6 +12,7 @@ struct pokedexApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environment(AuthenticationViewModel())
         }
     }
 }
